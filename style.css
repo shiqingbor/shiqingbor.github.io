@@ -1,0 +1,472 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.6;
+    color: #0a1929;
+    background: #f0f7ff;
+}
+
+/* 導航列 */
+nav {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(33, 150, 243, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 1rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+nav a {
+    color: #0a1929;
+    text-decoration: none;
+    padding: 0.5rem 1.5rem;
+    transition: color 0.3s;
+    font-weight: 500;
+}
+
+nav a:hover {
+    color: #0d47a1;
+}
+
+/* 容器 */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+/* 區塊樣式 */
+section {
+    background: #fff;
+    margin: 2rem 0;
+    padding: 3rem 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 15px rgba(33, 150, 243, 0.08);
+    animation: fadeIn 0.6s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: #01579b;
+}
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #0277bd;
+    border-bottom: 3px solid #0288d1;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+h3 {
+    font-size: 1.3rem;
+    color: #0277bd;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* 首頁英雄區 */
+.hero {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: #ffffff;
+    color: #0a1929;
+    border-radius: 10px;
+    border: 2px solid #e1f5fe;
+}
+
+.hero h1 {
+    color: #01579b;
+    font-size: 2.2rem;
+    margin-bottom: 0.8rem;
+    font-weight: 600;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    color: #546e7a;
+}
+
+.hero-tags {
+    display: flex;
+    gap: 0.8rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.tag {
+    background: #f5f5f5;
+    color: #0277bd;
+    padding: 0.4rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    border: 1px solid #e1f5fe;
+}
+
+/* 成就標籤 */
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.achievement-card {
+    background: #0277bd;
+    color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.achievement-card:hover {
+    transform: translateY(-5px);
+}
+
+.achievement-icon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* 專案卡片 */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.project-card {
+    border: 2px solid #bbdefb;
+    border-radius: 10px;
+    padding: 2rem;
+    transition: all 0.3s;
+    background: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    position: relative;
+}
+
+.project-card:hover {
+    border-color: #0277bd;
+    box-shadow: 0 5px 20px rgba(2, 119, 189, 0.3);
+    transform: translateY(-5px);
+}
+
+.project-card h3 {
+    margin-top: 0;
+    color: #01579b;
+}
+
+.project-tech {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.tech-badge {
+    background: #e1f5fe;
+    color: #01579b;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.view-more {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #0277bd;
+    font-weight: 600;
+    transition: transform 0.3s;
+}
+
+.project-card:hover .view-more {
+    transform: translateX(5px);
+}
+
+/* 專案詳細頁面 */
+.project-detail {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.back-btn {
+    display: inline-block;
+    color: #0277bd;
+    text-decoration: none;
+    margin-bottom: 2rem;
+    font-weight: 600;
+    transition: transform 0.3s;
+}
+
+.back-btn:hover {
+    transform: translateX(-5px);
+}
+
+.project-subtitle {
+    color: #0288d1;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.project-content {
+    line-height: 1.8;
+}
+
+.project-content h2 {
+    margin-top: 2rem;
+    font-size: 1.5rem;
+}
+
+.project-content p {
+    margin-top: 1rem;
+}
+
+.achievement-list {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.achievement-list li {
+    padding: 0.8rem 1rem;
+    background: #e1f5fe;
+    margin: 0.5rem 0;
+    border-radius: 8px;
+    border-left: 4px solid #0277bd;
+}
+
+/* 技能列表 */
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.skill-category {
+    background: #f5f5f5;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 4px solid #0277bd;
+}
+
+.skill-category h3 {
+    margin-top: 0;
+}
+
+.skill-list {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.skill-list li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.skill-list li:before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #0277bd;
+    font-weight: bold;
+}
+
+/* 經歷時間軸 */
+.timeline {
+    position: relative;
+    padding-left: 2rem;
+    margin-top: 2rem;
+}
+
+.timeline:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: #0277bd;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 2rem;
+    padding-left: 2rem;
+}
+
+.timeline-item:before {
+    content: '';
+    position: absolute;
+    left: -2.5rem;
+    top: 0.5rem;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: #0277bd;
+    border: 3px solid #fff;
+    box-shadow: 0 0 0 3px #0277bd;
+}
+
+/* 聯絡方式 */
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
+
+.contact-item {
+    text-align: center;
+    padding: 2rem;
+    background: #f5f5f5;
+    border-radius: 10px;
+    transition: all 0.3s;
+}
+
+.contact-item:hover {
+    background: #0277bd;
+    color: white;
+    transform: translateY(-5px);
+}
+
+.contact-item a {
+    color: inherit;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* 特質卡片 */
+.traits {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.trait-badge {
+    background: #0277bd;
+    color: white;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+}
+
+/* 響應式設計 */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero p {
+        font-size: 1.1rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+
+    section {
+        padding: 2rem 1rem;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+}
+
+/* 彈窗樣式 */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.7);
+    animation: fadeIn 0.3s;
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 600px;
+    max-height: 80vh;
+    overflow-y: auto;
+    position: relative;
+    animation: slideIn 0.3s;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.close {
+    position: absolute;
+    right: 1.5rem;
+    top: 1.5rem;
+    color: #999;
+    font-size: 2rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.close:hover {
+    color: #333;
+}
+
+.modal-content h3 {
+    margin-top: 0;
+    color: #01579b;
+}
